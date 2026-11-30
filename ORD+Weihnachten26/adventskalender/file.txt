@@ -1,0 +1,6 @@
+Title:"Tram kein Adv.kalender"
+Description:
+*****Markdown-Anfang*****
+**Außenansage** Diese Straba ist kein AdvKalender (DE und EN)
+*****Markdown-Ende*****
+Gong:gong-kurz.mp3
