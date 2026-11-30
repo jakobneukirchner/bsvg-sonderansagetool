@@ -1,6 +1,6 @@
 ORDNAME: Weihnachten 2026
 ORDDESCR:Hier befinden sich alle Weihnachstbezogenen Ansagen
-unlockedfrom:20261130-17:08
+unlockedfrom:20261130-1708
 unlockedto:20261228-2355
 allowspoiler:yes
 spoilertitle: Weihnachten 2026
