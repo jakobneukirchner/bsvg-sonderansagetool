@@ -1,0 +1,7 @@
+ORDNAME: Direktansprache (streng)
+ORDDESCR:Strenge Direktansprachen
+unlockedfrom:XXXXXXXX:XXXX
+unlockedto:XXXXXXXX:XXXX
+allowspoiler:yes
+spoilertitle:
+spoilerdescription:
