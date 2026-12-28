@@ -1,0 +1,6 @@
+Title:"Willkommen (allgemein)"
+Description:
+*****Markdown-Anfang*****
+**Innenansage/Außenansage** Begrüßung Hansetag - ***Nicht Hbf abspielen!*** (DE und EN)
+*****Markdown-Ende*****
+Gong:gong-kurz.mp3
