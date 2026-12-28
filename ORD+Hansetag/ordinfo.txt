@@ -1,7 +1,7 @@
 ORDNAME: Hansetag 2027
 ORDDESCR:Ansagen für den Hansetag 2027
-unlockedfrom:20261228:1415
+unlockedfrom:20270610:0000
 unlockedto:20270614:0400
-allowspoiler:yes
+allowspoiler:no
 spoilertitle: Hansetag
 spoilerdescription: Zum Hansetag 2027 werden die entsprechenden Ansagen freigeschaltet.
